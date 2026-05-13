@@ -1,3 +1,13 @@
+# clip_13 v1 reroll preview
+
+## 🎬 Video
+
+[▶ video.mp4](video.mp4) (50s, 5MB) — click to stream
+
+<video src="https://github.com/pretenditsacity/arcpod-clip13-v1-preview/raw/master/video.mp4" controls width="300"></video>
+
+---
+
 # clip_13 — spike_ref (4 images, accent=teal)
 
 **Duration:** 50.0s
